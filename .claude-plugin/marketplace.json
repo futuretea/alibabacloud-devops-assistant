@@ -1,0 +1,18 @@
+{
+  "name": "alibabacloud-devops-assistant",
+  "owner": {
+    "name": "futuretea"
+  },
+  "metadata": {
+    "description": "AlibabaCloud DevOps (Yunxiao) assistant for project management, code management, pipeline operations, and application delivery"
+  },
+  "plugins": [
+    {
+      "name": "alibabacloud-devops-assistant",
+      "source": "./",
+      "description": "AlibabaCloud DevOps (Yunxiao) assistant for project management, code management, pipeline operations, and application delivery (Community)",
+      "version": "1.0.0",
+      "keywords": ["alibabacloud", "yunxiao", "devops", "project-management", "work-items", "pipeline", "code-review", "deployment"]
+    }
+  ]
+}
